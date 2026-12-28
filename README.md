@@ -1,5 +1,5 @@
 # Suomilang
-shittiest esolang like ever
+shittiest esolang(deadfish copy u dumbass) like ever
 shitty guide here too:
 1st just download the fucking suomilang.h file dumbass
 2nd make a project with .c which is the C lang yes because this shit is actually a library
