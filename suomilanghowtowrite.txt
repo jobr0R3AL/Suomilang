@@ -1,4 +1,4 @@
 increment = "((&!?))"
 decrement = "[[!!%]]"
-square(loop) = "+"
+square = "+"
 output = "{{!#!#}}"
